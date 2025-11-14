@@ -1,0 +1,19 @@
+*{
+    background-color: gray;
+}
+.container{
+    justify-items: center;
+    margin-top: 100px;
+    align-items: center;
+
+
+    
+}
+
+#clock{
+    height: 50px;
+    width: 150px;
+    border: 2px solid black;
+    /* background-color: black; */
+    border-radius: 5px;
+}
